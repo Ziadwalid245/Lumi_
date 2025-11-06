@@ -1,0 +1,11 @@
+/home/ziad/projects/lumi/target/debug/deps/iced_glyphon-47cb4e2baf9cf277.d: /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/lib.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/cache.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/error.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/text_atlas.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/text_render.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/viewport.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/shader.wgsl
+
+/home/ziad/projects/lumi/target/debug/deps/libiced_glyphon-47cb4e2baf9cf277.rmeta: /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/lib.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/cache.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/error.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/text_atlas.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/text_render.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/viewport.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/shader.wgsl
+
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/lib.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/cache.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/error.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/text_atlas.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/text_render.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/viewport.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_glyphon-0.6.0/src/shader.wgsl:

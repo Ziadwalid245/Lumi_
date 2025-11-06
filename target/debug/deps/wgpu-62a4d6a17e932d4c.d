@@ -1,0 +1,14 @@
+/home/ziad/projects/lumi/target/debug/deps/wgpu-62a4d6a17e932d4c.d: /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/lib.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/backend/mod.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/backend/wgpu_core.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/context.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/mod.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/belt.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/device.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/encoder.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/init.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/macros.rs
+
+/home/ziad/projects/lumi/target/debug/deps/libwgpu-62a4d6a17e932d4c.rmeta: /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/lib.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/backend/mod.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/backend/wgpu_core.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/context.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/mod.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/belt.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/device.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/encoder.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/init.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/macros.rs
+
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/lib.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/backend/mod.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/backend/wgpu_core.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/context.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/mod.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/belt.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/device.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/encoder.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/util/init.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wgpu-0.19.4/src/macros.rs:

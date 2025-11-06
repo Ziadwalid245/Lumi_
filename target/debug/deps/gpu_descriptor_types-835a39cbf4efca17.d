@@ -1,0 +1,9 @@
+/home/ziad/projects/lumi/target/debug/deps/gpu_descriptor_types-835a39cbf4efca17.d: /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpu-descriptor-types-0.1.2/src/lib.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpu-descriptor-types-0.1.2/src/device.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpu-descriptor-types-0.1.2/src/types.rs
+
+/home/ziad/projects/lumi/target/debug/deps/libgpu_descriptor_types-835a39cbf4efca17.rlib: /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpu-descriptor-types-0.1.2/src/lib.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpu-descriptor-types-0.1.2/src/device.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpu-descriptor-types-0.1.2/src/types.rs
+
+/home/ziad/projects/lumi/target/debug/deps/libgpu_descriptor_types-835a39cbf4efca17.rmeta: /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpu-descriptor-types-0.1.2/src/lib.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpu-descriptor-types-0.1.2/src/device.rs /home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpu-descriptor-types-0.1.2/src/types.rs
+
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpu-descriptor-types-0.1.2/src/lib.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpu-descriptor-types-0.1.2/src/device.rs:
+/home/ziad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpu-descriptor-types-0.1.2/src/types.rs:

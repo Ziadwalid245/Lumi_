@@ -1,0 +1,1 @@
+/home/ziad/projects/lumi/target/debug/liblumi.rlib: /home/ziad/projects/lumi/src/get_text.rs /home/ziad/projects/lumi/src/gui.rs /home/ziad/projects/lumi/src/lib.rs /home/ziad/projects/lumi/src/send_text.rs
